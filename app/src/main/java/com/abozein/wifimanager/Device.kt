@@ -8,6 +8,8 @@ data class Device(
     var id: Long = System.currentTimeMillis(),
     var name: String = "",
     var mac: String = "",
+    var ip: String = "",
+    var connection: String = "", // Wi-Fi / Wi-Fi 5G / سلكي LAN
     var router: String = "huawei", // huawei أو tplink
     var hoursPerDay: Double = 0.0, // 0 = بلا حد
     var gbPerMonth: Double = 0.0,  // 0 = بلا حد
@@ -19,7 +21,8 @@ data class Device(
     var blocked: Boolean = false
 ) {
     fun toJson(): JSONObject = JSONObject().apply {
-        put("id", id); put("name", name); put("mac", mac); put("router", router)
+        put("id", id); put("name", name); put("mac", mac); put("ip", ip)
+        put("connection", connection); put("router", router)
         put("hoursPerDay", hoursPerDay); put("gbPerMonth", gbPerMonth)
         put("speedMbps", speedMbps); put("allowFrom", allowFrom); put("allowTo", allowTo)
         put("usedGb", usedGb); put("usedMinutesToday", usedMinutesToday)
@@ -31,6 +34,8 @@ data class Device(
             id = o.optLong("id", System.currentTimeMillis()),
             name = o.optString("name"),
             mac = o.optString("mac"),
+            ip = o.optString("ip"),
+            connection = o.optString("connection"),
             router = o.optString("router", "huawei"),
             hoursPerDay = o.optDouble("hoursPerDay", 0.0),
             gbPerMonth = o.optDouble("gbPerMonth", 0.0),
@@ -65,3 +70,11 @@ object DeviceStore {
             .edit().putString(KEY, arr.toString()).apply()
     }
 }
+
+/** جهاز متصل كما جلبه التطبيق من صفحة الراوتر نفسه. */
+data class RouterDevice(
+    val name: String = "",
+    val mac: String = "",
+    val ip: String = "",
+    val connection: String = ""
+)
