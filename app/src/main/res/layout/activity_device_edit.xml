@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/editTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="جهاز جديد"
+            android:textColor="@color/ink"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <EditText android:id="@+id/nameInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="اسم الجهاز (مثال: فون أحمد)" android:inputType="text" />
+        <EditText android:id="@+id/macInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="عنوان MAC (مثال: AA:BB:CC:DD:EE:FF)" android:inputType="text" />
+        <EditText android:id="@+id/hoursInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="حصة المدة بالساعات في اليوم (اتركها فاضية = بلا حد)" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/gbInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="حصة الجيجات في الشهر (اتركها فاضية = بلا حد)" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/speedInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="حد السرعة بالميجا (اتركها فاضية = بلا حد)" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/allowFromInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="مواعيد السماح من (مثال: 08:00)" android:inputType="text" />
+        <EditText android:id="@+id/allowToInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="مواعيد السماح إلى (مثال: 23:00)" android:inputType="text" />
+        <EditText android:id="@+id/usedGbInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="المستهلك حتى الآن بالجيجا (للمتابعة داخل التطبيق)" android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/saveBtn"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:text="حفظ" />
+
+        <Button
+            android:id="@+id/deleteBtn"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="حذف الجهاز"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

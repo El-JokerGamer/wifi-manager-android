@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إدارة شبكة الوايفاي</string>
+    <string name="login_title">تسجيل دخول الراوتر</string>
+    <string name="login_subtitle">سجّل دخولك بمعلومات إدارة الراوتر، والتطبيق هيتعامل مع موقع الراوتر بدالك</string>
+    <string name="router_huawei">هواوي DN8245V</string>
+    <string name="router_tplink">TP-Link TD-W8961N</string>
+    <string name="router_ip">عنوان الراوتر</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="password">كلمة المرور</string>
+    <string name="connect">اتصال</string>
+    <string name="remember_note">البيانات بتتحفظ مشفرة على فونك بس، ومش بتتبعت لأي مكان</string>
+    <string name="dashboard_title">لوحة التحكم</string>
+    <string name="add_device">إضافة جهاز</string>
+    <string name="show_router_page">إظهار صفحة الراوتر</string>
+    <string name="hide_router_page">إخفاء صفحة الراوتر</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="quota_note">ملحوظة صريحة: حصص الجيجات بتتابع جوه التطبيق لأن الراوترين مفيهمش عدّاد جيجات لكل جهاز، والفصل التلقائي بالجيجات بيحتاج التطبيق يفضل شغال على نفس شبكة الوايفاي.</string>
+</resources>
